@@ -1,0 +1,12 @@
+ Starting browser: chromium
+ Headless mode: False (headed: True)
+Navigating to base URL: https://tutorialsninja.com/demo/
+Tracing enable - capturing screenshots and actions
+Unable to click Logout link: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text='Logout'").nth(1)
+
+ Test: 'test_perform_logout' result:FAILED
+Trace saved: reports/traces/test_perform_logout_trace.zip
+Video attached to allure report
+ Closing browser context and stopping playwright...

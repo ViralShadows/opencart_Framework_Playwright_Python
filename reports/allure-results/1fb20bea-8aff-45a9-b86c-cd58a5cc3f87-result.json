@@ -1,0 +1,1 @@
+{"name": "test_valid_user_login", "status": "passed", "start": 1784025922034, "stop": 1784025938050, "uuid": "692bffe2-ae4c-457c-9a54-9f52f56a6d94", "testCaseId": "bc0571d77419ce711f50b52b2cc44204", "fullName": "tests.test_login#test_valid_user_login", "titlePath": ["tests", "test_login.py"]}

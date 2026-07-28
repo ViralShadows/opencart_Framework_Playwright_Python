@@ -1,0 +1,12 @@
+ Starting browser: chromium
+ Headless mode: False (headed: True)
+Navigating to base URL: https://tutorialsninja.com/demo/
+Tracing enable - capturing screenshots and actions
+ Exception while clicking Login button: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[value=\"Login\"]")
+
+ Test: 'test_invalid_user_login' result:FAILED
+Trace saved: reports/traces/test_invalid_user_login_trace.zip
+Video attached to allure report
+ Closing browser context and stopping playwright...

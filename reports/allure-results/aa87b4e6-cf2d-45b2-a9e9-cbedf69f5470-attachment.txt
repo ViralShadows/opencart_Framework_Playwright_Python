@@ -1,0 +1,8 @@
+ Starting browser: chromium
+ Headless mode: False (headed: True)
+Navigating to base URL: https://tutorialsninja.com/demo/
+Tracing enable - capturing screenshots and actions
+ Test: 'test_add_product_to_cart' result:FAILED
+Trace saved: reports/traces/test_add_product_to_cart_trace.zip
+Video attached to allure report
+ Closing browser context and stopping playwright...

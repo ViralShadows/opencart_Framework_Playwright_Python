@@ -1,0 +1,8 @@
+ Starting browser: chromium
+ Headless mode: False (headed: True)
+Navigating to base URL: https://tutorialsninja.com/demo/
+Tracing enable - capturing screenshots and actions
+ Test: 'test_login_data_driven[Valid login-pavanol@abc.com-test@123-success]' result:FAILED
+Trace saved: reports/traces/test_login_data_driven[Valid login-pavanol@abc.com-test@123-success]_trace.zip
+Video attached to allure report
+ Closing browser context and stopping playwright...

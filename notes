@@ -1,0 +1,29 @@
+all packages which are installed are specific to that project. you need to install packages required for those specific project again.
+Once install and if you want to move project to somewhere else then those packages are also brought together with the help of .venv
+conftest file contain fixture which we will use in many py files
+config.py has common data which we will use in multiple test cases
+pytest.ini,config.py and conftest.py should be available globally and not in package or directory within project as it is required to read from sub directories etc
+pages folder should have all page object classes
+tests folder should have all the test cases
+
+couldn't automate the cases like graphs, captha, colour, UI related, dynamic kind of data, look and feel, size, alignment such GUI cases need to be done manually
+
+In realtime scenario only one file of test data is created and used like json or csv or xlsx but for the sake of understanding we are using all 3
+
+to see the allure reports we have to add command in command line terminal after it is created
+command is
+allure generate reports/allure-results and then path_of_the_folder_of_allure_report_generated
+allure serve allure-report
+
+Whenever we are working in ci cd , we need a file called requirements.txt which includes the packages we have used in project hence whenever the project is moved to somewhere
+else then this packages should be called before on time so that there will be no failure.
+and run a command in terminal
+pip install -r requirements.txt
+
+git init command is one time command and has to do once for every project initially to initialize virtual .git creation.
+
+git config --global user.name "your name"
+git config --global user.email "your email"
+The above two commands are one time to know the git your name and email and this will be remembered by the git forever. you can change it using same command
+
+

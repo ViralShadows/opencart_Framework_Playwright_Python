@@ -1,0 +1,7 @@
+ Starting browser: chromium
+ Headless mode: False (headed: True)
+Navigating to base URL: https://tutorialsninja.com/demo/
+Tracing enable - capturing screenshots and actions
+ Test: 'test_perform_login' result:PASSED
+Trace saved: reports/traces/test_perform_login_trace.zip
+ Closing browser context and stopping playwright...

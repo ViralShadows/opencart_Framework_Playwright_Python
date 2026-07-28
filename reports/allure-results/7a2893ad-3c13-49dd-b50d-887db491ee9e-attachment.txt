@@ -1,0 +1,26 @@
+ Starting browser: chromium
+ Headless mode: False (headed: True)
+Navigating to base URL: https://tutorialsninja.com/demo/
+Tracing enable - capturing screenshots and actions
+ Exception while clicking 'Login': Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(":text-is('Login')")
+    - locator resolved to <a href="https://tutorialsninja.com/demo/index.php?route=account/login">Login</a>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+ Test: 'test_user_logout' result:FAILED
+Trace saved: reports/traces/test_user_logout_trace.zip
+Video attached to allure report
+ Closing browser context and stopping playwright...
